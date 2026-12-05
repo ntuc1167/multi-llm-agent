@@ -1,0 +1,44 @@
+{
+  "providers": [
+    {
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-flash",
+      "name": "deepseek-flash",
+      "note": "DeepSeek-V4.1-Flash-1017：快又便宜"
+    },
+    {
+      "api_key_env": "DEEPSEEK_API_KEY",
+      "base_url": "https://api.deepseek.com/v1",
+      "model": "deepseek-v4-pro",
+      "name": "deepseek-pro",
+      "note": "DeepSeek-V4-Pro-0813：較強"
+    },
+    {
+      "api_key_env": "OPENAI_API_KEY",
+      "base_url": "https://api.openai.com/v1",
+      "model": "gpt-4o-mini",
+      "name": "openai",
+      "note": "OpenAI 範例，請把 model 改成你要用的模型"
+    },
+    {
+      "api_key_env": "GEMINI_API_KEY",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+      "model": "gemini-2.5-flash",
+      "name": "gemini",
+      "note": "Gemini OpenAI 相容端點，請把 model 改成你要用的模型"
+    },
+    {
+      "api_key_env": null,
+      "base_url": "http://localhost:11434/v1",
+      "model": "llama3.1",
+      "name": "ollama",
+      "note": "本機 Ollama，免金鑰，需先在本機執行 ollama serve 並拉好模型"
+    }
+  ],
+  "router": {
+    "fast": "deepseek-flash",
+    "strong": "deepseek-pro",
+    "threshold": 2
+  }
+}
